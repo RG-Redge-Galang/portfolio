@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <!--Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="/index.html"><img id="logo" src="assets/images/logo.png" alt="Personal Logo"></a>
+        <div class="nav-right">
+            <div class="links">
+                <a href="/index.html">Home</a>
+                <a href="/about.html">About</a>
+                <a href="/projects.html">Projects</a>
+                <a href="/contact.html">Contact</a>
+            </div>
+            <img id="mode-toggle" src="assets/images/light_mode.png" alt="Toggle Dark/Light Mode"
+                style="cursor:pointer">
+        </div>
+    </nav>
+    <div class="main-content">
+        <div class="about">
+            <div class="left-about">
+                <img src="assets/images/profile.jpg" alt="" class="profile">
+            </div>
+            <div class="right-about">
+                <p>I'm Redge Raphael C. Galang, a 20-year-old<br>IT Web Development student with a focus on<br>backend web
+                    applications.</p>
+                <br>
+                <p>I'm passionate about building tools and systems<br> that are both useful and memorable. What drives<br>
+                    me is creating experiences that truly help people,<br> knowing my work made someone's day a
+                    little<br>easier is what drives me to create.</p>
+            </div>
+        </div>
+        <div class="skills">
+            <!-- TECHNICAL -->
+            <div class="technical-skills">
+                <div class="skills-header-container">
+            <h3>Technical Skills</h3>
+            <div class="trailing-rectangle"></div>
+            <div class="trailing-rectangle-2"></div>
+        </div>
+
+                <div class="technical-skills-buttons">
+                    <button data-skill="HTML" data-level="95">HTML</button>
+                    <button data-skill="CSS" data-level="90">CSS</button>
+                    <button data-skill="JavaScript" data-level="80">JavaScript</button>
+                    <button data-skill="PHP" data-level="75">PHP</button>
+                    <button data-skill="Flutter" data-level="60">Flutter</button>
+                </div>
+                <div class="skill-wrapper">
+                    <span class="skill-percent tech-percent">0%</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill tech-fill"></div>
+                    </div>
+                </div>
+                <p class="skill-description tech-description">
+                    HTML is the foundation of every web page I build.
+                </p>
+            </div>
+            <!-- SOFT -->
+            <div class="soft-skills">
+                 <div class="skills-header-container">
+            <h3>Soft Skills</h3>
+            <div class="trailing-rectangle"></div>
+            <div class="trailing-rectangle-2"></div>
+        </div>
+                <div class="soft-skills-buttons">
+                    <button data-skill="Communication" data-level="80">Communication</button>
+                    <button data-skill="ProblemSolving" data-level="85">Problem Solving</button>
+                    <button data-skill="Creativity" data-level="80">Creativity</button>
+                    <button data-skill="Teamwork" data-level="80">Teamwork</button>
+                </div>
+                <div class="skill-wrapper">
+                    <span class="skill-percent soft-percent">0%</span>
+                    <div class="skill-bar">
+                        <div class="skill-fill soft-fill"></div>
+                    </div>
+                </div>
+                <p class="skill-description soft-description">
+                    Strong communication skills in collaborative environments.
+                </p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="left-footer">
+            <h4>Galang Redge</h4>
+            <h4>Web Developer | UI Designer</h4>
+        </div>
+        <div class="center-footer">
+            <h4>Created by Redge Galang · 2026</h4>
+        </div>
+        <div class="right-icons">
+            <img src="assets/images/github.png" alt="Github Logo">
+            <img src="assets/images/linkedIn.png" alt="LinkedIn Logo">
+            <img src="assets/images/email.png" alt="Email Logo">
+        </div>
+    </footer>
+
+</body>
+<script src='main.js'></script>
+
+</html>

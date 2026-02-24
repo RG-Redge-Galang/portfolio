@@ -1,0 +1,39 @@
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 160vh;
+    overflow-x: hidden;
+}
+.container{
+    background-color: #2b2b2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    position:relative
+}
+#hex-grid{
+    height: 100vh;
+    background: #000;
+}
+#hex-grid .grid{
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: url(assets/images/grid.svg)repeat;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background-size: 500px;
+}
+#hex-grid .light{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 15em;
+    height: 15em;
+    filter:blur(15px);
+    background: linear-gradient(90deg,#B91C1C 0%,#b91c8a 100%);
+    z-index: 0;
+}
